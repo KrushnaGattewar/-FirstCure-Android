@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FIRST-CURE</string>
+    <string name="tagline">AI-Powered Skin Cancer Detection</string>
+    <string name="disclaimer">This AI analysis is NOT a clinical diagnosis. Always consult a licensed dermatologist.</string>
+    <string name="find_dermatologist">Find Nearby Dermatologist</string>
+    <string name="analyze">Analyze with AI</string>
+    <string name="cancerous">Cancerous</string>
+    <string name="non_cancerous">Non-Cancerous</string>
+    <string name="confidence">Confidence</string>
+</resources>

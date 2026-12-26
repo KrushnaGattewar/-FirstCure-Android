@@ -1,0 +1,3 @@
+-keep class com.firstcure.app.ml.** { *; }
+-keep class org.tensorflow.lite.** { *; }
+-dontwarn org.tensorflow.lite.**

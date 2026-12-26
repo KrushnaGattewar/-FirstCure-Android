@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /cases/{caseId} {
+
+      // Patient can create their own case (initial upload)
+      allow create: if request.auth != null
+                    && request.auth.uid == request.resource.data.userId
+                    && request.resource.data.status == "pending_review";
+
+      // Patient can read only their own cases
+      allow read: if request.auth != null
+                  && request.auth.uid == resource.data.userId;
+
+      // Doctor (custom claim) can read any case queued for review
+      allow read: if request.auth != null
+                  && request.auth.token.role == "doctor";
+
+      // ONLY doctors can update status/confirmedLabel/confirmedByDoctorId
+      allow update: if request.auth != null
+                    && request.auth.token.role == "doctor"
+                    && request.resource.data.userId == resource.data.userId; // can't reassign ownership
+
+      // Nobody deletes medical records from the client - do this via
+      // an admin-only Cloud Function with an audit trail if ever needed.
+      allow delete: if false;
+    }
+  }
+}

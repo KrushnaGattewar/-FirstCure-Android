@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary">#00897B</color>
+    <color name="primary_dark">#00695C</color>
+    <color name="primary_light">#4DB6AC</color>
+    <color name="accent">#FF6F00</color>
+
+    <!-- UI Colors -->
+    <color name="background">#F5F7FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="splash_bg">#004D40</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="error">#D32F2F</color>
+    <color name="success">#2E7D32</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Cancer Type Colors -->
+    <color name="melanoma_color">#C62828</color>
+    <color name="bcc_color">#E64A19</color>
+    <color name="ak_color">#F57F17</color>
+    <color name="nevi_color">#2E7D32</color>
+    <color name="bk_color">#1565C0</color>
+    <color name="df_color">#6A1B9A</color>
+    <color name="vl_color">#00838F</color>
+</resources>
